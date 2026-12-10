@@ -90,7 +90,7 @@ Die Prüfung steht im Setter der Property. Der Konstruktor setzt die Werte über
 | `PartTimeEmployee` | `HourlyRate` | grösser als 0 |
 | `PartTimeEmployee` | `HoursWorked` | 0 bis 180 |
 | `Intern` | `FixedMonthlyPay` | 0 oder mehr |
-| `Intern` | `MaxHours` | grösser als 0 |
+| `Intern` | `MaxHours` | grösser als 0 und nicht kleiner als die schon gearbeiteten Stunden |
 | `Intern` | `HoursWorked` | 0 bis `MaxHours` |
 | `EmployeeManager` | `Id` | darf noch nicht vorhanden sein (Prüfung beim Hinzufügen) |
 

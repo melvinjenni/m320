@@ -3,6 +3,9 @@
     <Project Path="D1/Bank/Bank.csproj" />
     <Project Path="D1/Heating/Heating.csproj" />
   </Folder>
+  <Folder Name="/D2/">
+    <Project Path="D2/FlightSchedule/FlightSchedule.csproj" />
+  </Folder>
   <Folder Name="/V1/">
     <Project Path="V1/EmployeeManagement/EmployeeManagement.csproj" />
   </Folder>
